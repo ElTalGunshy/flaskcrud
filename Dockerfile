@@ -11,4 +11,4 @@ COPY . .
 
 EXPOSE 8080
 
-CMD ["python", "app/main.py"]
+CMD ["sh", "-c", "python init_db.py && python app/main.py"]
